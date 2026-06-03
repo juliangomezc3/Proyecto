@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Proyecto base con Vite, HTML, CSS, Bootstrap y JavaScript para un curso de desarrollo web."
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <title>Curso Web - Vite Vanilla JS</title>
+  </head>
+  <body>
+    <header class="site-header border-bottom">
+      <div class="container py-3">
+        <!--
+          Clase 1:
+          - reemplazar este contenido por tu nombre y tu profesión
+          - agregar una navegación con links internos (#sobre-mi, #habilidades, etc.)
+          - decidir si querés usar navbar de Bootstrap o HTML + CSS propio
+        -->
+        <h1 class="m-0">Julian Gomez Cisneros</h1>
+        <nav>
+    <ul>
+        <li><a href="#Presentacion">Presentación</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="container py-5" id="presentacion">
+  <div class="row align-items-center">
+
+    <div class="col-md-7">
+      <h1>Presentación</h1>
+      <p>
+        Soy un joven de 24 años que actualmente esta trabajando en una fabrica de nautica, en el sector de ventanas.
+        Ademas, estoy estudiando analista en sistemas, donde estoy desarrollando nuevos conocimientos de programacion
+        y tecnologias.
+      </p>
+      
+    </div>
+
+      <section class="container py-5 border-top" id="sobre-mi">
+        <!--
+          Clase 1:
+          - usar esta sección para contar quién sos
+          - podrías sumar estudios, experiencia o intereses
+          - si querés, dividila en columnas con Bootstrap
+        -->
+        <div class="row">
+
+    <div class="col-md-6">
+      <h3 class="h4">Quién soy</h3>
+      <p>
+        Soy estudiante de analista en sistemas con interés en el desarrollo web y las
+        nuevas tecnologías. Me gusta aprender constantemente y enfrentar nuevos
+        desafíos que me permitan mejorar mis habilidades.
+        Actualmente me encuentro desarrollando proyectos utilizando HTML, CSS y JavaScript, 
+        fortaleciendo mis conocimientos.
+      </p>
+      <p>
+        Tambien, estoy trabajando en una fabrica ambientada al rubro de nautica. 
+        Me especializo en el sector de armado de ventanas
+      </p>
+    </div>
+
+    <div class="col-md-6">
+      <h3 class="h4">Educación</h3>
+
+      <ul class="list-group">
+        <li class="list-group-item">
+        Bachillerato en ciencias sociales
+        </li>
+        <li class="list-group-item">
+        Estudiante en analista en sistemas 
+        </li>
+        <li class="list-group-item">
+        Ingles (Intermedio)
+        </li>
+      
+      </ul>
+    </div>
+
+      <section class="container py-5 border-top" id="habilidades">
+        <h3 class="h4 mb-3">Habilidades</h3>
+        
+      <span class="badge bg-success p-3 me-2 mb-2">CSS</span>
+      <span class="badge bg-warning text-dark p-3 me-2 mb-2">JavaScript</span>
+      <span class="badge bg-info text-dark p-3 me-2 mb-2">HTML</span>
+      <span class="badge bg-secondary p-3 me-2 mb-2">Git</span>
+      <span class="badge bg-dark p-3 me-2 mb-2">GitHub</span>
+    </div>
+
+    <div class="col-md-6">
+      <h3 class="h4 mb-3">Fortalezas</h3>
+
+      <ul class="list-group">
+        <li class="list-group-item">✅ Trabajo en equipo</li>
+        <li class="list-group-item">✅ Resolución de problemas</li>
+        <li class="list-group-item">✅ Aprendizaje continuo</li>
+        <li class="list-group-item">✅ Organización y responsabilidad</li>
+        <li class="list-group-item">✅ Adaptabilidad</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+      <section class="container py-5 border-top" id="proyectos">
+        <!--
+          Clase 1 o tarea:
+          - mostrar proyectos, trabajos o experiencias destacadas
+          - podrías usar cards con título, descripción y links
+          - esta sección suma mucho valor de portfolio
+        -->
+        <h2>Proyectos</h2>
+        <p>Completá esta sección con trabajos, prácticas o proyectos personales.</p>
+
+        <div class="placeholder-box mt-4 p-4">
+          <p class="mb-0 text-secondary">Espacio sugerido para cards de proyectos o experiencia.</p>
+        </div>
+      </section>
+
+      <section class="container py-5 border-top" id="contacto">
+  <h2 class="text-center mb-5">Contacto</h2>
+
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+
+      <form>
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input
+            type="text"
+            class="form-control"
+            id="nombre"
+            placeholder="Ingresá tu nombre"
+          >
+        </div>
+
+        <div class="mb-3">
+          <label for="gmail" class="form-label">Correo electrónico</label>
+          <input
+            type="email"
+            class="form-control"
+            id="gmail"
+            placeholder="nombre@gmail.com"
+          >
+        </div>
+
+        <div class="mb-3">
+          <label for="mensaje" class="form-label">Mensaje</label>
+          <textarea
+            class="form-control"
+            id="mensaje"
+            rows="3"
+            placeholder="Escribí tu mensaje"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+          Enviar mensaje
+        </button>
+      </form>
+
+      <div class="mt-4">
+        <p><strong>gmail:</strong> juliangomezc3@gmail.com</p>
+        <p><strong>Ubicación:</strong> Buenos Aires, Argentina</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 15px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00bfff;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #f4f4f4;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav>
+        <ul>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Tu Nombre</h1>
+        <p>Tu Profesión</p>
+    </header>
+
+    <!-- Secciones -->
+    <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p>Soy estudiante/desarrollador apasionado por la tecnología y el desarrollo web.</p>
+    </section>
+
+    <section id="habilidades">
+        <h2>Habilidades</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </section>
+
+    <section id="proyectos">
+        <h2>Proyectos</h2>
+        <p>Aquí mostraré mis proyectos.</p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>correo@ejemplo.com</p>
+    </section>
+
+    <section class="container py-5 border-top" id="sobre-mi">
+  <h2 class="text-center mb-5">Sobre mí</h2>
+
+  <div class="row">
+
+    <div class="col-md-6">
+      <h3 class="h4">Quién soy</h3>
+      <p>
+        Soy estudiante de programación con interés en el desarrollo web y las
+        nuevas tecnologías. Me gusta aprender constantemente y enfrentar nuevos
+        desafíos que me permitan mejorar mis habilidades técnicas y creativas.
+      </p>
+
+      <p>
+        Actualmente me encuentro desarrollando proyectos utilizando HTML, CSS,
+        Bootstrap y JavaScript, fortaleciendo mis conocimientos para construir
+        aplicaciones modernas y responsivas.
+      </p>
+    </div>
+
+    <div class="col-md-6">
+      <h3 class="h4">Educación e intereses</h3>
+
+      <ul class="list-group">
+        <li class="list-group-item">
+          📚 Estudiante de Programación
+        </li>
+        <li class="list-group-item">
+          💻 Desarrollo Web Front-End
+        </li>
+        <li class="list-group-item">
+          🚀 Aprendizaje continuo de nuevas tecnologías
+        </li>
+        <li class="list-group-item">
+          🎯 Interés en diseño web y experiencia de usuario
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+Si querés personalizarlo
+
+Cambiá:
+
+"Estudiante de Programación" por tu carrera o profesión.
+
+<section class="container py-5 border-top" id="habilidades">
+  <h2 class="text-center mb-5">Habilidades</h2>
+
+  <div class="row">
+
+    <div class="col-md-6 mb-4">
+      <h3 class="h4 mb-3">Tecnologías</h3>
+
+      <span class="badge bg-primary p-3 me-2 mb-2">HTML</span>
+      <span class="badge bg-success p-3 me-2 mb-2">CSS</span>
+      <span class="badge bg-warning text-dark p-3 me-2 mb-2">JavaScript</span>
+      <span class="badge bg-info text-dark p-3 me-2 mb-2">Bootstrap</span>
+      <span class="badge bg-secondary p-3 me-2 mb-2">Git</span>
+      <span class="badge bg-dark p-3 me-2 mb-2">GitHub</span>
+    </div>
+
+    <div class="col-md-6">
+      <h3 class="h4 mb-3">Fortalezas</h3>
+
+      <ul class="list-group">
+        <li class="list-group-item">✅ Trabajo en equipo</li>
+        <li class="list-group-item">✅ Resolución de problemas</li>
+        <li class="list-group-item">✅ Aprendizaje continuo</li>
+        <li class="list-group-item">✅ Organización y responsabilidad</li>
+        <li class="list-group-item">✅ Adaptabilidad</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+<section class="container py-5 border-top" id="proyectos">
+  <h2 class="text-center mb-5">Proyectos</h2>
+
+  <div class="row g-4">
+
+    <!-- Proyecto 1 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Portfolio Personal</h5>
+          <p class="card-text">
+            Sitio web desarrollado con HTML, CSS y Bootstrap para presentar mi perfil profesional,
+            habilidades y proyectos.
+          </p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="#" class="btn btn-primary btn-sm">Ver Proyecto</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 2 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Calculadora Web</h5>
+          <p class="card-text">
+            Aplicación desarrollada con HTML, CSS y JavaScript para realizar operaciones matemáticas básicas.
+          </p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="#" class="btn btn-primary btn-sm">Ver Proyecto</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 3 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Landing Page</h5>
+          <p class="card-text">
+            Diseño responsive de una página promocional utilizando Bootstrap y buenas prácticas de maquetación.
+          </p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="#" class="btn btn-primary btn-sm">Ver Proyecto</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="container py-5 border-top" id="contacto">
+  <h2 class="text-center mb-5">Contacto</h2>
+
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+
+      <form>
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input
+            type="text"
+            class="form-control"
+            id="nombre"
+            placeholder="Ingresá tu nombre"
+          >
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Correo electrónico</label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            placeholder="nombre@email.com"
+          >
+        </div>
+
+        <div class="mb-3">
+          <label for="mensaje" class="form-label">Mensaje</label>
+          <textarea
+            class="form-control"
+            id="mensaje"
+            rows="5"
+            placeholder="Escribí tu mensaje"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+          Enviar mensaje
+        </button>
+      </form>
+
+      <div class="mt-4">
+        <p><strong>Email:</strong> tuemail@gmail.com</p>
+        <p><strong>Ubicación:</strong> Buenos Aires, Argentina</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<footer class="site-footer border-top">
+  <div class="container py-4 text-center">
+
+    <h5>Tu Nombre</h5>
+
+    <p class="mb-2">
+      Estudiante de Programación | Desarrollador Web en formación
+    </p>
+
+    <div class="mb-3">
+      <a href="#" class="text-decoration-none me-3">GitHub</a>
+      <a href="#" class="text-decoration-none me-3">LinkedIn</a>
+      <a href="#" class="text-decoration-none">Instagram</a>
+    </div>
+
+    <small class="text-muted">
+      © 2026 - Portfolio Personal. Todos los derechos reservados.
+    </small>
+
+  </div>
+</footer>
+</body>
+</html>
